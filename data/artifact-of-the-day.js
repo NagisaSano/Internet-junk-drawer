@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-11-30",
-  "name": "Solar-Powered Portable Ritual",
-  "category": "Domestic myth",
-  "vibe": "Gentle menace",
-  "description": "A gentle menace domestic myth that adds ceremonial weight to tiny bad ideas until someone mistakes it for a serious tool. It is usually found under the glow of a late-night monitor.",
+  "id": "daily-2026-12-02",
+  "name": "Polite Cursor Oracle",
+  "category": "Tiny machine",
+  "vibe": "Warm absurdity",
+  "description": "A warm absurdity tiny machine that makes the desktop feel 14% more haunted in a useful way until the room becomes emotionally better organized. It is usually found under the glow of a late-night monitor.",
   "threat": "Decorative menace",
   "usefulness": "Strangely practical",
   "habitat": "under the glow of a late-night monitor",
-  "ritual": "Spin once before making plans",
-  "sigil": "{} \\\\ []\n[] 00 ::\n\\\\ \\\\ []",
+  "ritual": "Launch only after coffee",
+  "sigil": "++ () ()\n[] 00 {}\n[] :: ()",
   "archivedAt": null,
-  "dateKey": "2026-11-30",
-  "publishedAt": "2026-11-30T21:25:08.426Z"
+  "dateKey": "2026-12-02",
+  "publishedAt": "2026-12-02T05:46:44.505Z"
 };
