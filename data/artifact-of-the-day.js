@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-12-02",
-  "name": "Polite Cursor Oracle",
-  "category": "Tiny machine",
-  "vibe": "Warm absurdity",
-  "description": "A warm absurdity tiny machine that makes the desktop feel 14% more haunted in a useful way until the room becomes emotionally better organized. It is usually found under the glow of a late-night monitor.",
-  "threat": "Decorative menace",
-  "usefulness": "Strangely practical",
-  "habitat": "under the glow of a late-night monitor",
-  "ritual": "Launch only after coffee",
-  "sigil": "++ () ()\n[] 00 {}\n[] :: ()",
+  "id": "daily-2026-12-03",
+  "name": "Solar-Powered Cursor Oracle",
+  "category": "Domestic myth",
+  "vibe": "Administrative whimsy",
+  "description": "An administrative whimsy domestic myth that adds ceremonial weight to tiny bad ideas until someone mistakes it for a serious tool. It is usually found near forgotten tabs.",
+  "threat": "Safe for office folklore",
+  "usefulness": "Excellent for morale",
+  "habitat": "near forgotten tabs",
+  "ritual": "Whisper a filename and refresh",
+  "sigil": "() ++ \\\\\n:: 00 []\n() \\\\ ::",
   "archivedAt": null,
-  "dateKey": "2026-12-02",
-  "publishedAt": "2026-12-02T05:46:44.505Z"
+  "dateKey": "2026-12-03",
+  "publishedAt": "2026-12-03T10:14:32.667Z"
 };
