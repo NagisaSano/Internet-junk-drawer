@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-12-05",
-  "name": "Invisible Cursor Oracle",
-  "category": "Ceremonial clutter",
-  "vibe": "Administrative whimsy",
-  "description": "An administrative whimsy ceremonial clutter that makes the desktop feel 14% more haunted in a useful way until nobody can remember why it is charming, only that it is. It is usually found inside shared folders nobody owns.",
-  "threat": "Harmless if respected",
-  "usefulness": "Suspiciously efficient",
+  "id": "daily-2026-12-06",
+  "name": "Emergency Wi-Fi Totem",
+  "category": "Tiny machine",
+  "vibe": "Glorified side quest",
+  "description": "A glorified side quest tiny machine that makes the desktop feel 14% more haunted in a useful way until a stranger assumes there is a deeper system. It is usually found inside shared folders nobody owns.",
+  "threat": "Mildly destabilizing",
+  "usefulness": "Mostly ceremonial",
   "habitat": "inside shared folders nobody owns",
-  "ritual": "Double-click at dusk",
-  "sigil": "~~ :: ++\n## 00 {}\n() \\\\ \\\\",
+  "ritual": "Launch only after coffee",
+  "sigil": "() \\\\ //\n++ 00 ##\n{} ~~ ++",
   "archivedAt": null,
-  "dateKey": "2026-12-05",
-  "publishedAt": "2026-12-05T17:13:28.192Z"
+  "dateKey": "2026-12-06",
+  "publishedAt": "2026-12-06T17:08:47.151Z"
 };
