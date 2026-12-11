@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-12-09",
-  "name": "Museum-Grade Side Quest Engine",
-  "category": "Office folklore",
-  "vibe": "Warm absurdity",
-  "description": "A warm absurdity office folklore that turns ordinary files into suspiciously meaningful relics until someone mistakes it for a serious tool. It is usually found under the glow of a late-night monitor.",
+  "id": "daily-2026-12-11",
+  "name": "Invisible Side Quest Engine",
+  "category": "Digital keepsake",
+  "vibe": "Low-stakes prophecy",
+  "description": "A low-stakes prophecy digital keepsake that relabels clutter as if it had a curator until someone mistakes it for a serious tool. It is usually found behind a very confident desktop shortcut.",
   "threat": "Questionably legal in spirit",
-  "usefulness": "Useful under moonlight",
-  "habitat": "under the glow of a late-night monitor",
-  "ritual": "Whisper a filename and refresh",
-  "sigil": "[] {} <>\n## 00 {}\n() :: //",
+  "usefulness": "Strangely practical",
+  "habitat": "behind a very confident desktop shortcut",
+  "ritual": "Ask nothing from it directly",
+  "sigil": "## ## {}\n~~ 00 <>\n## {} ++",
   "archivedAt": null,
-  "dateKey": "2026-12-09",
-  "publishedAt": "2026-12-09T23:26:51.704Z"
+  "dateKey": "2026-12-11",
+  "publishedAt": "2026-12-11T01:32:59.443Z"
 };
