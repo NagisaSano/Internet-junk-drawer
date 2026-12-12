@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-12-11",
-  "name": "Invisible Side Quest Engine",
-  "category": "Digital keepsake",
-  "vibe": "Low-stakes prophecy",
-  "description": "A low-stakes prophecy digital keepsake that relabels clutter as if it had a curator until someone mistakes it for a serious tool. It is usually found behind a very confident desktop shortcut.",
-  "threat": "Questionably legal in spirit",
-  "usefulness": "Strangely practical",
-  "habitat": "behind a very confident desktop shortcut",
-  "ritual": "Ask nothing from it directly",
-  "sigil": "## ## {}\n~~ 00 <>\n## {} ++",
+  "id": "daily-2026-12-12",
+  "name": "Biodegradable Mood Spreadsheet",
+  "category": "Ceremonial clutter",
+  "vibe": "Warm absurdity",
+  "description": "A warm absurdity ceremonial clutter that relabels clutter as if it had a curator until the repo gains one more unexplained feature. It is usually found under the glow of a late-night monitor.",
+  "threat": "Harmless if respected",
+  "usefulness": "Suspiciously efficient",
+  "habitat": "under the glow of a late-night monitor",
+  "ritual": "Offer it one broken bookmark",
+  "sigil": "\\\\ () //\n:: 00 //\n{} () {}",
   "archivedAt": null,
-  "dateKey": "2026-12-11",
-  "publishedAt": "2026-12-11T01:32:59.443Z"
+  "dateKey": "2026-12-12",
+  "publishedAt": "2026-12-12T01:30:19.490Z"
 };
