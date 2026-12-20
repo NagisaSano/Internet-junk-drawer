@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-12-19",
-  "name": "Solar-Powered Cursor Oracle",
+  "id": "daily-2026-12-20",
+  "name": "Caffeinated Mood Spreadsheet",
   "category": "Browser wildlife",
-  "vibe": "Warm absurdity",
-  "description": "A warm absurdity browser wildlife that converts unread pings into decorative confidence until a stranger assumes there is a deeper system. It is usually found between two unfinished side projects.",
-  "threat": "Mildly destabilizing",
-  "usefulness": "Strangely practical",
-  "habitat": "between two unfinished side projects",
-  "ritual": "Spin once before making plans",
-  "sigil": "## <> ~~\n:: 00 ()\n\\\\ // \\\\",
+  "vibe": "Curated nonsense",
+  "description": "A curated nonsense browser wildlife that adds ceremonial weight to tiny bad ideas until a stranger assumes there is a deeper system. It is usually found inside shared folders nobody owns.",
+  "threat": "Harmless if respected",
+  "usefulness": "Useful under moonlight",
+  "habitat": "inside shared folders nobody owns",
+  "ritual": "Launch only after coffee",
+  "sigil": ":: ## ~~\n:: 00 ##\n{} ## //",
   "archivedAt": null,
-  "dateKey": "2026-12-19",
-  "publishedAt": "2026-12-19T14:10:33.368Z"
+  "dateKey": "2026-12-20",
+  "publishedAt": "2026-12-20T14:32:40.168Z"
 };
