@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-12-20",
-  "name": "Caffeinated Mood Spreadsheet",
-  "category": "Browser wildlife",
-  "vibe": "Curated nonsense",
-  "description": "A curated nonsense browser wildlife that adds ceremonial weight to tiny bad ideas until a stranger assumes there is a deeper system. It is usually found inside shared folders nobody owns.",
-  "threat": "Harmless if respected",
+  "id": "daily-2026-12-21",
+  "name": "Invisible Notification Harp",
+  "category": "Ceremonial clutter",
+  "vibe": "Glorified side quest",
+  "description": "A glorified side quest ceremonial clutter that makes the desktop feel 14% more haunted in a useful way until a stranger assumes there is a deeper system. It is usually found behind a very confident desktop shortcut.",
+  "threat": "Decorative menace",
   "usefulness": "Useful under moonlight",
-  "habitat": "inside shared folders nobody owns",
-  "ritual": "Launch only after coffee",
-  "sigil": ":: ## ~~\n:: 00 ##\n{} ## //",
+  "habitat": "behind a very confident desktop shortcut",
+  "ritual": "Double-click at dusk",
+  "sigil": ":: // []\n:: 00 ~~\n() [] ~~",
   "archivedAt": null,
-  "dateKey": "2026-12-20",
-  "publishedAt": "2026-12-20T14:32:40.168Z"
+  "dateKey": "2026-12-21",
+  "publishedAt": "2026-12-21T17:54:55.707Z"
 };
