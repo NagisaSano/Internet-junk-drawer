@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-12-22",
-  "name": "Biodegradable Wi-Fi Totem",
-  "category": "Domestic myth",
-  "vibe": "Gentle menace",
-  "description": "A gentle menace domestic myth that makes the desktop feel 14% more haunted in a useful way until a stranger assumes there is a deeper system. It is usually found next to screenshots with no context.",
-  "threat": "Questionably legal in spirit",
-  "usefulness": "Suspiciously efficient",
+  "id": "daily-2026-12-23",
+  "name": "Unauthorized Inbox Goblin",
+  "category": "Ceremonial clutter",
+  "vibe": "Glorified side quest",
+  "description": "A glorified side quest ceremonial clutter that makes procrastination feel like archival practice until someone mistakes it for a serious tool. It is usually found next to screenshots with no context.",
+  "threat": "Decorative menace",
+  "usefulness": "Useful under moonlight",
   "habitat": "next to screenshots with no context",
-  "ritual": "Double-click at dusk",
-  "sigil": "<> ++ ()\n{} 00 {}\n<> :: <>",
+  "ritual": "Offer it one broken bookmark",
+  "sigil": "// ++ []\n// 00 <>\n// [] {}",
   "archivedAt": null,
-  "dateKey": "2026-12-22",
-  "publishedAt": "2026-12-22T15:52:47.711Z"
+  "dateKey": "2026-12-23",
+  "publishedAt": "2026-12-23T15:47:33.010Z"
 };
