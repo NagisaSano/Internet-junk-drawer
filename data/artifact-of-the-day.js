@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-12-25",
-  "name": "Solar-Powered Browser Shrine",
-  "category": "Domestic myth",
-  "vibe": "Curated nonsense",
-  "description": "A curated nonsense domestic myth that relabels clutter as if it had a curator until nobody can remember why it is charming, only that it is. It is usually found behind a very confident desktop shortcut.",
-  "threat": "Mildly destabilizing",
+  "id": "daily-2026-12-26",
+  "name": "Unauthorized Inbox Goblin",
+  "category": "Tiny machine",
+  "vibe": "Low-stakes prophecy",
+  "description": "A low-stakes prophecy tiny machine that adds ceremonial weight to tiny bad ideas until nobody can remember why it is charming, only that it is. It is usually found between two unfinished side projects.",
+  "threat": "Harmless if respected",
   "usefulness": "Strangely practical",
-  "habitat": "behind a very confident desktop shortcut",
-  "ritual": "Spin once before making plans",
-  "sigil": "++ ++ ()\n## 00 ::\n:: // {}",
+  "habitat": "between two unfinished side projects",
+  "ritual": "Whisper a filename and refresh",
+  "sigil": "{} // ~~\n// 00 ##\n++ {} <>",
   "archivedAt": null,
-  "dateKey": "2026-12-25",
-  "publishedAt": "2026-12-25T15:43:35.162Z"
+  "dateKey": "2026-12-26",
+  "publishedAt": "2026-12-26T14:54:17.145Z"
 };
