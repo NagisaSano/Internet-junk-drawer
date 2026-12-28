@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-12-27",
-  "name": "Pocket-Sized Tab Fossil",
-  "category": "Digital keepsake",
-  "vibe": "Glorified side quest",
-  "description": "A glorified side quest digital keepsake that turns ordinary files into suspiciously meaningful relics until you accidentally start believing in its workflow. It is usually found under the glow of a late-night monitor.",
-  "threat": "Harmless if respected",
-  "usefulness": "Suspiciously efficient",
-  "habitat": "under the glow of a late-night monitor",
-  "ritual": "Offer it one broken bookmark",
-  "sigil": "() ~~ ()\n() 00 {}\n{} // ++",
+  "id": "daily-2026-12-28",
+  "name": "Museum-Grade Side Quest Engine",
+  "category": "Office folklore",
+  "vibe": "Administrative whimsy",
+  "description": "An administrative whimsy office folklore that converts unread pings into decorative confidence until nobody can remember why it is charming, only that it is. It is usually found near forgotten tabs.",
+  "threat": "Mildly destabilizing",
+  "usefulness": "Useful under moonlight",
+  "habitat": "near forgotten tabs",
+  "ritual": "Launch only after coffee",
+  "sigil": "// ++ ()\n// 00 {}\n\\\\ \\\\ //",
   "archivedAt": null,
-  "dateKey": "2026-12-27",
-  "publishedAt": "2026-12-27T15:20:34.470Z"
+  "dateKey": "2026-12-28",
+  "publishedAt": "2026-12-28T19:00:30.939Z"
 };
