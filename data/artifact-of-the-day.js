@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-12-28",
-  "name": "Museum-Grade Side Quest Engine",
-  "category": "Office folklore",
-  "vibe": "Administrative whimsy",
-  "description": "An administrative whimsy office folklore that converts unread pings into decorative confidence until nobody can remember why it is charming, only that it is. It is usually found near forgotten tabs.",
-  "threat": "Mildly destabilizing",
-  "usefulness": "Useful under moonlight",
-  "habitat": "near forgotten tabs",
+  "id": "daily-2026-12-29",
+  "name": "Solar-Powered Inbox Goblin",
+  "category": "Soft threat",
+  "vibe": "Curated nonsense",
+  "description": "A curated nonsense soft threat that makes the desktop feel 14% more haunted in a useful way until the room becomes emotionally better organized. It is usually found behind a very confident desktop shortcut.",
+  "threat": "Safe for office folklore",
+  "usefulness": "Strangely practical",
+  "habitat": "behind a very confident desktop shortcut",
   "ritual": "Launch only after coffee",
-  "sigil": "// ++ ()\n// 00 {}\n\\\\ \\\\ //",
+  "sigil": "## <> ::\n[] 00 ##\n\\\\ :: {}",
   "archivedAt": null,
-  "dateKey": "2026-12-28",
-  "publishedAt": "2026-12-28T19:00:30.939Z"
+  "dateKey": "2026-12-29",
+  "publishedAt": "2026-12-29T16:31:38.889Z"
 };
