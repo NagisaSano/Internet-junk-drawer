@@ -1,15 +1,15 @@
 window.INTERNET_JUNK_DRAWER_DAILY = {
-  "id": "daily-2026-12-31",
-  "name": "Overengineered Tab Fossil",
+  "id": "daily-2027-01-01",
+  "name": "Museum-Grade Inbox Goblin",
   "category": "Office folklore",
-  "vibe": "Glorified side quest",
-  "description": "A glorified side quest office folklore that turns ordinary files into suspiciously meaningful relics until you accidentally start believing in its workflow. It is usually found next to screenshots with no context.",
-  "threat": "Decorative menace",
-  "usefulness": "Strangely practical",
-  "habitat": "next to screenshots with no context",
+  "vibe": "Low-stakes prophecy",
+  "description": "A low-stakes prophecy office folklore that makes the desktop feel 14% more haunted in a useful way until the repo gains one more unexplained feature. It is usually found near forgotten tabs.",
+  "threat": "Mildly destabilizing",
+  "usefulness": "Mostly ceremonial",
+  "habitat": "near forgotten tabs",
   "ritual": "Double-click at dusk",
-  "sigil": "[] <> \\\\\n[] 00 ~~\n\\\\ [] ++",
+  "sigil": "{} :: ::\n<> 00 ++\n## [] ++",
   "archivedAt": null,
-  "dateKey": "2026-12-31",
-  "publishedAt": "2026-12-31T16:24:44.695Z"
+  "dateKey": "2027-01-01",
+  "publishedAt": "2027-01-01T16:41:30.786Z"
 };
